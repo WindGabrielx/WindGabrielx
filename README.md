@@ -11,7 +11,7 @@ I collaborated with various companies to complete project tasks and frequently t
 
 I hope to learn and grow within a company that has an effective system, where I can apply my skills and continue developing them for the future.
 
-🌱 Otherwise, I am trying to change my career path and focus on seeking a role as a  **`DATA ENGINEER OR DATA ANALYST `** . I hope to learn and grow within a company that has an effective system, where I can apply my skills and continue developing them for the future So that's why my repository is related to data work.
+🌱 Otherwise, I am trying to change my career path and focus on seeking a role as a  **`DATA ENGINEER OR DATA SCIENCE `** . I hope to learn and grow within a company that has an effective system, where I can apply my skills and continue developing them for the future So that's why my repository is related to data work.
 
 
 #
